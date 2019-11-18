@@ -5,3 +5,5 @@ FAQ
 https://stackoverflow.com/questions/7948494/whats-the-difference-between-a-python-module-and-a-python-package
 
 * Module imports and __init__.py in Python: https://stackoverflow.com/questions/35727134/module-imports-and-init-py-in-python
+
+* Reading csv files: https://www.geeksforgeeks.org/working-csv-files-python/
